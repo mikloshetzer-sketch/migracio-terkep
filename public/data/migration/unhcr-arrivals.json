@@ -4,7 +4,7 @@
     "source": "UNHCR",
     "source_name": "Europe Sea Arrivals",
     "source_url": "https://data.unhcr.org/en/situations/europe-sea-arrivals",
-    "generated_at": "2026-12-06T13:43:39.909Z",
+    "generated_at": "2026-12-07T15:46:16.602Z",
     "year": 2026,
     "coverage": [
       "Italy",
@@ -19,16 +19,16 @@
   },
   "summary": {
     "year": 2026,
-    "arrivals_ytd": 125259,
-    "sea_arrivals_ytd": 111652,
-    "land_arrivals_ytd": 13607,
-    "calculated_ytd": 125259,
+    "arrivals_ytd": 125933,
+    "sea_arrivals_ytd": 112312,
+    "land_arrivals_ytd": 13621,
+    "calculated_ytd": 125933,
     "ytd_difference": 0,
-    "latest_available_month": "2026-11-01",
-    "latest_month_arrivals": 27247,
-    "latest_month_sea_arrivals": 26712,
-    "latest_month_land_arrivals": 535,
-    "monthly_records": 11,
+    "latest_available_month": "2026-12-01",
+    "latest_month_arrivals": 546,
+    "latest_month_sea_arrivals": 541,
+    "latest_month_land_arrivals": 5,
+    "monthly_records": 12,
     "seven_day_arrivals": null,
     "thirty_day_arrivals": null,
     "seven_day_status": "requires_daily_or_event_level_data",
@@ -169,9 +169,22 @@
       "date": "2026-11-01",
       "year": 2026,
       "month": 11,
-      "people": 27247,
-      "sea_arrivals": 26712,
-      "land_arrivals": 535,
+      "people": 27375,
+      "sea_arrivals": 26831,
+      "land_arrivals": 544,
+      "calculation_difference": 0,
+      "granularity": "monthly",
+      "data_type": "arrival",
+      "source": "UNHCR",
+      "source_dataset": "Europe Sea Arrivals"
+    },
+    {
+      "date": "2026-12-01",
+      "year": 2026,
+      "month": 12,
+      "people": 546,
+      "sea_arrivals": 541,
+      "land_arrivals": 5,
       "calculation_difference": 0,
       "granularity": "monthly",
       "data_type": "arrival",
@@ -182,22 +195,22 @@
   "diagnostics": {
     "total": {
       "widget_id": "686750",
-      "raw_records": 11,
-      "valid_2026_records": 11
+      "raw_records": 12,
+      "valid_2026_records": 12
     },
     "sea": {
       "widget_id": "686751",
-      "raw_records": 11,
-      "valid_2026_records": 11
+      "raw_records": 12,
+      "valid_2026_records": 12
     },
     "land": {
       "widget_id": "686752",
-      "raw_records": 11,
-      "valid_2026_records": 11
+      "raw_records": 12,
+      "valid_2026_records": 12
     },
     "arithmetic_check": {
-      "total_ytd": 125259,
-      "sea_plus_land_ytd": 125259,
+      "total_ytd": 125933,
+      "sea_plus_land_ytd": 125933,
       "difference": 0,
       "status": "ok"
     }
