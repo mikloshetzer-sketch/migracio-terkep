@@ -1,7 +1,7 @@
 {
   "metadata": {
     "dataset": "EU Migration Monitor - Dashboard Summary",
-    "generated_at": "2026-12-08T15:42:25.017Z",
+    "generated_at": "2026-12-09T18:03:52.771Z",
     "source": "UNHCR",
     "source_dataset": "Europe Sea Arrivals",
     "source_url": "https://data.unhcr.org/en/situations/europe-sea-arrivals",
@@ -9,46 +9,46 @@
   },
   "headline": {
     "year": 2026,
-    "arrivals_ytd": 125933,
-    "sea_arrivals_ytd": 112312,
-    "land_arrivals_ytd": 13621,
-    "sea_share_percent": 89.18,
-    "land_share_percent": 10.82
+    "arrivals_ytd": 126112,
+    "sea_arrivals_ytd": 112394,
+    "land_arrivals_ytd": 13718,
+    "sea_share_percent": 89.12,
+    "land_share_percent": 10.88
   },
   "periods": {
     "last_7_days": {
       "label": "Last 7 days",
       "available": true,
-      "arrivals": 10217,
-      "actual_days": 7,
+      "arrivals": 10396,
+      "actual_days": 8,
       "reference_date": "2026-12-01",
-      "current_date": "2026-12-08",
+      "current_date": "2026-12-09",
       "status": "ok"
     },
     "last_30_days": {
       "label": "Last 30 days",
       "available": true,
-      "arrivals": 26999,
+      "arrivals": 26603,
       "actual_days": 30,
-      "reference_date": "2026-11-08",
-      "current_date": "2026-12-08",
+      "reference_date": "2026-11-09",
+      "current_date": "2026-12-09",
       "status": "ok"
     },
     "latest_reported_change": {
       "label": "Latest reported change",
       "available": true,
-      "arrivals": 0,
+      "arrivals": 179,
       "actual_days": 1,
-      "reference_date": "2026-12-07",
-      "current_date": "2026-12-08",
+      "reference_date": "2026-12-08",
+      "current_date": "2026-12-09",
       "status": "ok"
     }
   },
   "latest_month": {
     "date": "2026-12-01",
-    "arrivals": 546,
-    "sea_arrivals": 541,
-    "land_arrivals": 5,
+    "arrivals": 730,
+    "sea_arrivals": 628,
+    "land_arrivals": 102,
     "month_status": "partial",
     "month_complete": false,
     "change": null,
@@ -58,21 +58,21 @@
     "available": true,
     "latest_complete_month": {
       "date": "2026-11-01",
-      "arrivals": 27375,
-      "sea_arrivals": 26831,
+      "arrivals": 27413,
+      "sea_arrivals": 26869,
       "land_arrivals": 544
     },
     "previous_complete_month": {
       "date": "2026-10-01",
-      "arrivals": 19588,
-      "sea_arrivals": 18522,
+      "arrivals": 19545,
+      "sea_arrivals": 18479,
       "land_arrivals": 1066
     },
-    "change": 7787,
-    "change_percent": 39.75
+    "change": 7868,
+    "change_percent": 40.26
   },
   "data_status": {
-    "snapshot_count": 137,
+    "snapshot_count": 138,
     "seven_day_available": true,
     "thirty_day_available": true,
     "latest_available_month": "2026-12-01",

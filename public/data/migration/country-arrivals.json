@@ -1,7 +1,7 @@
 {
   "metadata": {
     "dataset": "EU Migration Monitor - Country Arrivals",
-    "generated_at": "2026-12-08T15:42:22.989Z",
+    "generated_at": "2026-12-09T18:03:50.778Z",
     "year": 2026,
     "source": "UNHCR",
     "source_dataset": "Europe Sea Arrivals",
@@ -19,8 +19,8 @@
     "important_note": "Country datasets may have different reporting cut-off dates. Malta remains excluded until a stable country-level source is added."
   },
   "summary": {
-    "regional_arrivals_ytd": 125933,
-    "country_breakdown_total": 125820,
+    "regional_arrivals_ytd": 126112,
+    "country_breakdown_total": 125999,
     "country_breakdown_coverage_percent": 99.91,
     "covered_countries": 4,
     "configured_countries": 4,
@@ -30,7 +30,7 @@
     "top_arrival_country_hu": "Spanyolország",
     "top_arrival_country_code": "ES",
     "top_arrival_country_arrivals": 49410,
-    "top_arrival_country_share_percent": 39.24
+    "top_arrival_country_share_percent": 39.18
   },
   "countries": [
     {
@@ -41,7 +41,7 @@
       "arrivals_ytd": 49410,
       "sea_arrivals_ytd": null,
       "land_arrivals_ytd": null,
-      "share_of_regional_total_percent": 39.24,
+      "share_of_regional_total_percent": 39.18,
       "latest_month": {
         "date": "2026-11-01",
         "year": 2026,
@@ -134,12 +134,12 @@
       "country_hu": "Görögország",
       "country_code": "GR",
       "route": "Eastern Mediterranean",
-      "arrivals_ytd": 45044,
-      "sea_arrivals_ytd": 37648,
-      "land_arrivals_ytd": 7396,
-      "share_of_regional_total_percent": 35.77,
+      "arrivals_ytd": 45223,
+      "sea_arrivals_ytd": 37730,
+      "land_arrivals_ytd": 7493,
+      "share_of_regional_total_percent": 35.86,
       "latest_month": null,
-      "latest_data_date": "2026-11-29",
+      "latest_data_date": "2026-12-06",
       "monthly": [],
       "status": "ok",
       "data_granularity": "annual_cumulative",
@@ -148,14 +148,14 @@
         {
           "type": "sea",
           "url": "https://data.unhcr.org/population/?geo_id=640&population_group=4797&sv_id=100&widget_id=688680&year=latest",
-          "date": "2026-11-29",
-          "people": 37648
+          "date": "2026-12-06",
+          "people": 37730
         },
         {
           "type": "land",
           "url": "https://data.unhcr.org/population/?geo_id=640&population_group=4798&sv_id=100&widget_id=688681&year=latest",
-          "date": "2026-11-29",
-          "people": 7396
+          "date": "2026-12-06",
+          "people": 7493
         }
       ]
     },
@@ -167,7 +167,7 @@
       "arrivals_ytd": 29665,
       "sea_arrivals_ytd": 29665,
       "land_arrivals_ytd": null,
-      "share_of_regional_total_percent": 23.56,
+      "share_of_regional_total_percent": 23.52,
       "latest_month": {
         "date": "2026-12-01",
         "year": 2026,
