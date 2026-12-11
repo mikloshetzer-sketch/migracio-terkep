@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T20:53:28.047Z",
+  "generated_at": "2026-12-11T21:58:11.080Z",
   "status": "ok",
   "source": "Eurostat",
   "source_type": "official",
@@ -20,7 +20,7 @@
     }
   },
   "asylum_applications_monthly": {
-    "latest_period": "2026-10",
+    "latest_period": "2026-11",
     "totals_by_country": {
       "AT": 0,
       "BE": 0,
