@@ -1,7 +1,7 @@
 {
   "metadata": {
     "dataset": "EU Migration Monitor - Dashboard Summary",
-    "generated_at": "2026-12-12T19:51:56.145Z",
+    "generated_at": "2026-12-13T19:16:49.274Z",
     "source": "UNHCR",
     "source_dataset": "Europe Sea Arrivals",
     "source_url": "https://data.unhcr.org/en/situations/europe-sea-arrivals",
@@ -21,8 +21,8 @@
       "available": true,
       "arrivals": 853,
       "actual_days": 7,
-      "reference_date": "2026-12-05",
-      "current_date": "2026-12-12",
+      "reference_date": "2026-12-06",
+      "current_date": "2026-12-13",
       "status": "ok"
     },
     "last_30_days": {
@@ -30,8 +30,8 @@
       "available": true,
       "arrivals": 25124,
       "actual_days": 30,
-      "reference_date": "2026-11-12",
-      "current_date": "2026-12-12",
+      "reference_date": "2026-11-13",
+      "current_date": "2026-12-13",
       "status": "ok"
     },
     "latest_reported_change": {
@@ -39,8 +39,8 @@
       "available": true,
       "arrivals": 0,
       "actual_days": 1,
-      "reference_date": "2026-12-11",
-      "current_date": "2026-12-12",
+      "reference_date": "2026-12-12",
+      "current_date": "2026-12-13",
       "status": "ok"
     }
   },
@@ -72,7 +72,7 @@
     "change_percent": 40.26
   },
   "data_status": {
-    "snapshot_count": 141,
+    "snapshot_count": 142,
     "seven_day_available": true,
     "thirty_day_available": true,
     "latest_available_month": "2026-12-01",
