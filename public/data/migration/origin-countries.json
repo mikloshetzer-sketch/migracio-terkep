@@ -1,7 +1,7 @@
 {
   "metadata": {
     "dataset": "EU Migration Monitor - Countries of Origin",
-    "generated_at": "2026-12-13T19:16:49.187Z",
+    "generated_at": "2026-12-14T21:13:42.977Z",
     "year": 2026,
     "source": "UNHCR",
     "source_dataset": "Europe Sea Arrivals",
@@ -21,20 +21,20 @@
     "movement_records": 61,
     "distinct_origin_categories": 31,
     "distinct_named_origins": 30,
-    "top_origin_country": "Algeria",
-    "top_origin_country_code": "ALG",
-    "top_origin_observed_people": 12490,
+    "top_origin_country": "Bangladesh",
+    "top_origin_country_code": "BGD",
+    "top_origin_observed_people": 13683,
     "top_origin_destination_count": 2,
     "strongest_observed_movement": {
-      "origin_country": "Algeria",
-      "origin_country_code": "ALG",
-      "destination_country": "Spain",
-      "destination_country_hu": "Spanyolország",
-      "destination_country_code": "ES",
-      "route": "Western Mediterranean / West African Atlantic",
-      "scope": "sea_and_land_arrivals",
-      "people": 9044,
-      "data_date": "2026-09-30"
+      "origin_country": "Sudan",
+      "origin_country_code": "SUD",
+      "destination_country": "Greece",
+      "destination_country_hu": "Görögország",
+      "destination_country_code": "GR",
+      "route": "Eastern Mediterranean",
+      "scope": "sea_arrivals",
+      "people": 10391,
+      "data_date": "2026-10-31"
     }
   },
   "by_destination": [
@@ -553,15 +553,15 @@
       "route": "Eastern Mediterranean",
       "scope": "sea_arrivals",
       "scope_label": "Sea arrivals",
-      "data_date": "2026-09-30",
-      "published_origin_total": 23330,
+      "data_date": "2026-10-31",
+      "published_origin_total": 29594,
       "origin_categories": 16,
       "status": "ok",
       "source_url": "https://data.unhcr.org/population/get/origin?fromDate=2026-01-01&geo_id=640&limit=16&population_collection=28&population_group=4996&sv_id=100&widget_id=688676",
       "origins": [
         {
           "year": 2026,
-          "data_date": "2026-09-30",
+          "data_date": "2026-10-31",
           "origin_country": "Sudan",
           "origin_country_code": "SUD",
           "destination_country": "Greece",
@@ -570,15 +570,15 @@
           "route": "Eastern Mediterranean",
           "scope": "sea_arrivals",
           "scope_label": "Sea arrivals",
-          "people": 7538,
+          "people": 10391,
           "source": "Government",
           "source_dataset": "Europe Sea Arrivals",
           "is_aggregate_origin": false,
-          "share_of_published_origin_data_percent": 32.31
+          "share_of_published_origin_data_percent": 35.11
         },
         {
           "year": 2026,
-          "data_date": "2026-09-30",
+          "data_date": "2026-10-31",
           "origin_country": "Bangladesh",
           "origin_country_code": "BGD",
           "destination_country": "Greece",
@@ -587,15 +587,15 @@
           "route": "Eastern Mediterranean",
           "scope": "sea_arrivals",
           "scope_label": "Sea arrivals",
-          "people": 6150,
+          "people": 7569,
           "source": "Government",
           "source_dataset": "Europe Sea Arrivals",
           "is_aggregate_origin": false,
-          "share_of_published_origin_data_percent": 26.36
+          "share_of_published_origin_data_percent": 25.58
         },
         {
           "year": 2026,
-          "data_date": "2026-09-30",
+          "data_date": "2026-10-31",
           "origin_country": "Afghanistan",
           "origin_country_code": "AFG",
           "destination_country": "Greece",
@@ -604,15 +604,15 @@
           "route": "Eastern Mediterranean",
           "scope": "sea_arrivals",
           "scope_label": "Sea arrivals",
-          "people": 1820,
+          "people": 2105,
           "source": "Government",
           "source_dataset": "Europe Sea Arrivals",
           "is_aggregate_origin": false,
-          "share_of_published_origin_data_percent": 7.8
+          "share_of_published_origin_data_percent": 7.11
         },
         {
           "year": 2026,
-          "data_date": "2026-09-30",
+          "data_date": "2026-10-31",
           "origin_country": "Egypt",
           "origin_country_code": "ARE",
           "destination_country": "Greece",
@@ -621,15 +621,15 @@
           "route": "Eastern Mediterranean",
           "scope": "sea_arrivals",
           "scope_label": "Sea arrivals",
-          "people": 1678,
+          "people": 1998,
           "source": "Government",
           "source_dataset": "Europe Sea Arrivals",
           "is_aggregate_origin": false,
-          "share_of_published_origin_data_percent": 7.19
+          "share_of_published_origin_data_percent": 6.75
         },
         {
           "year": 2026,
-          "data_date": "2026-09-30",
+          "data_date": "2026-10-31",
           "origin_country": "Eritrea",
           "origin_country_code": "ERT",
           "destination_country": "Greece",
@@ -638,15 +638,15 @@
           "route": "Eastern Mediterranean",
           "scope": "sea_arrivals",
           "scope_label": "Sea arrivals",
-          "people": 1082,
+          "people": 1415,
           "source": "Government",
           "source_dataset": "Europe Sea Arrivals",
           "is_aggregate_origin": false,
-          "share_of_published_origin_data_percent": 4.64
+          "share_of_published_origin_data_percent": 4.78
         },
         {
           "year": 2026,
-          "data_date": "2026-09-30",
+          "data_date": "2026-10-31",
           "origin_country": "Others",
           "origin_country_code": "OTH",
           "destination_country": "Greece",
@@ -655,15 +655,15 @@
           "route": "Eastern Mediterranean",
           "scope": "sea_arrivals",
           "scope_label": "Sea arrivals",
-          "people": 987,
+          "people": 1147,
           "source": "Government",
           "source_dataset": "Europe Sea Arrivals",
           "is_aggregate_origin": true,
-          "share_of_published_origin_data_percent": 4.23
+          "share_of_published_origin_data_percent": 3.88
         },
         {
           "year": 2026,
-          "data_date": "2026-09-30",
+          "data_date": "2026-10-31",
           "origin_country": "South Sudan",
           "origin_country_code": "SSD",
           "destination_country": "Greece",
@@ -672,15 +672,15 @@
           "route": "Eastern Mediterranean",
           "scope": "sea_arrivals",
           "scope_label": "Sea arrivals",
-          "people": 754,
+          "people": 1013,
           "source": "Government",
           "source_dataset": "Europe Sea Arrivals",
           "is_aggregate_origin": false,
-          "share_of_published_origin_data_percent": 3.23
+          "share_of_published_origin_data_percent": 3.42
         },
         {
           "year": 2026,
-          "data_date": "2026-09-30",
+          "data_date": "2026-10-31",
           "origin_country": "Yemen",
           "origin_country_code": "YEM",
           "destination_country": "Greece",
@@ -689,32 +689,15 @@
           "route": "Eastern Mediterranean",
           "scope": "sea_arrivals",
           "scope_label": "Sea arrivals",
-          "people": 742,
+          "people": 910,
           "source": "Government",
           "source_dataset": "Europe Sea Arrivals",
           "is_aggregate_origin": false,
-          "share_of_published_origin_data_percent": 3.18
+          "share_of_published_origin_data_percent": 3.07
         },
         {
           "year": 2026,
-          "data_date": "2026-09-30",
-          "origin_country": "Syrian Arab Rep.",
-          "origin_country_code": "SYR",
-          "destination_country": "Greece",
-          "destination_country_hu": "Görögország",
-          "destination_country_code": "GR",
-          "route": "Eastern Mediterranean",
-          "scope": "sea_arrivals",
-          "scope_label": "Sea arrivals",
-          "people": 693,
-          "source": "Government",
-          "source_dataset": "Europe Sea Arrivals",
-          "is_aggregate_origin": false,
-          "share_of_published_origin_data_percent": 2.97
-        },
-        {
-          "year": 2026,
-          "data_date": "2026-09-30",
+          "data_date": "2026-10-31",
           "origin_country": "Somalia",
           "origin_country_code": "SOM",
           "destination_country": "Greece",
@@ -723,15 +706,32 @@
           "route": "Eastern Mediterranean",
           "scope": "sea_arrivals",
           "scope_label": "Sea arrivals",
-          "people": 568,
+          "people": 748,
           "source": "Government",
           "source_dataset": "Europe Sea Arrivals",
           "is_aggregate_origin": false,
-          "share_of_published_origin_data_percent": 2.43
+          "share_of_published_origin_data_percent": 2.53
         },
         {
           "year": 2026,
-          "data_date": "2026-09-30",
+          "data_date": "2026-10-31",
+          "origin_country": "Syrian Arab Rep.",
+          "origin_country_code": "SYR",
+          "destination_country": "Greece",
+          "destination_country_hu": "Görögország",
+          "destination_country_code": "GR",
+          "route": "Eastern Mediterranean",
+          "scope": "sea_arrivals",
+          "scope_label": "Sea arrivals",
+          "people": 738,
+          "source": "Government",
+          "source_dataset": "Europe Sea Arrivals",
+          "is_aggregate_origin": false,
+          "share_of_published_origin_data_percent": 2.49
+        },
+        {
+          "year": 2026,
+          "data_date": "2026-10-31",
           "origin_country": "Ethiopia",
           "origin_country_code": "ETH",
           "destination_country": "Greece",
@@ -740,15 +740,15 @@
           "route": "Eastern Mediterranean",
           "scope": "sea_arrivals",
           "scope_label": "Sea arrivals",
-          "people": 418,
+          "people": 537,
           "source": "Government",
           "source_dataset": "Europe Sea Arrivals",
           "is_aggregate_origin": false,
-          "share_of_published_origin_data_percent": 1.79
+          "share_of_published_origin_data_percent": 1.81
         },
         {
           "year": 2026,
-          "data_date": "2026-09-30",
+          "data_date": "2026-10-31",
           "origin_country": "State of Palestine",
           "origin_country_code": "GAZ",
           "destination_country": "Greece",
@@ -757,32 +757,15 @@
           "route": "Eastern Mediterranean",
           "scope": "sea_arrivals",
           "scope_label": "Sea arrivals",
-          "people": 374,
+          "people": 443,
           "source": "Government",
           "source_dataset": "Europe Sea Arrivals",
           "is_aggregate_origin": false,
-          "share_of_published_origin_data_percent": 1.6
+          "share_of_published_origin_data_percent": 1.5
         },
         {
           "year": 2026,
-          "data_date": "2026-09-30",
-          "origin_country": "Sierra Leone",
-          "origin_country_code": "SLE",
-          "destination_country": "Greece",
-          "destination_country_hu": "Görögország",
-          "destination_country_code": "GR",
-          "route": "Eastern Mediterranean",
-          "scope": "sea_arrivals",
-          "scope_label": "Sea arrivals",
-          "people": 149,
-          "source": "Government",
-          "source_dataset": "Europe Sea Arrivals",
-          "is_aggregate_origin": false,
-          "share_of_published_origin_data_percent": 0.64
-        },
-        {
-          "year": 2026,
-          "data_date": "2026-09-30",
+          "data_date": "2026-10-31",
           "origin_country": "Stateless",
           "origin_country_code": "STA",
           "destination_country": "Greece",
@@ -791,15 +774,32 @@
           "route": "Eastern Mediterranean",
           "scope": "sea_arrivals",
           "scope_label": "Sea arrivals",
-          "people": 140,
+          "people": 172,
           "source": "Government",
           "source_dataset": "Europe Sea Arrivals",
           "is_aggregate_origin": false,
-          "share_of_published_origin_data_percent": 0.6
+          "share_of_published_origin_data_percent": 0.58
         },
         {
           "year": 2026,
-          "data_date": "2026-09-30",
+          "data_date": "2026-10-31",
+          "origin_country": "Sierra Leone",
+          "origin_country_code": "SLE",
+          "destination_country": "Greece",
+          "destination_country_hu": "Görögország",
+          "destination_country_code": "GR",
+          "route": "Eastern Mediterranean",
+          "scope": "sea_arrivals",
+          "scope_label": "Sea arrivals",
+          "people": 152,
+          "source": "Government",
+          "source_dataset": "Europe Sea Arrivals",
+          "is_aggregate_origin": false,
+          "share_of_published_origin_data_percent": 0.51
+        },
+        {
+          "year": 2026,
+          "data_date": "2026-10-31",
           "origin_country": "Senegal",
           "origin_country_code": "SEN",
           "destination_country": "Greece",
@@ -808,15 +808,15 @@
           "route": "Eastern Mediterranean",
           "scope": "sea_arrivals",
           "scope_label": "Sea arrivals",
-          "people": 136,
+          "people": 138,
           "source": "Government",
           "source_dataset": "Europe Sea Arrivals",
           "is_aggregate_origin": false,
-          "share_of_published_origin_data_percent": 0.58
+          "share_of_published_origin_data_percent": 0.47
         },
         {
           "year": 2026,
-          "data_date": "2026-09-30",
+          "data_date": "2026-10-31",
           "origin_country": "Cameroon",
           "origin_country_code": "CMR",
           "destination_country": "Greece",
@@ -825,11 +825,11 @@
           "route": "Eastern Mediterranean",
           "scope": "sea_arrivals",
           "scope_label": "Sea arrivals",
-          "people": 101,
+          "people": 118,
           "source": "Government",
           "source_dataset": "Europe Sea Arrivals",
           "is_aggregate_origin": false,
-          "share_of_published_origin_data_percent": 0.43
+          "share_of_published_origin_data_percent": 0.4
         }
       ]
     },
@@ -1138,6 +1138,78 @@
   ],
   "origin_totals": [
     {
+      "origin_country": "Bangladesh",
+      "origin_country_code": "BGD",
+      "people": 13683,
+      "destination_count": 2,
+      "destinations": [
+        {
+          "destination_country": "Italy",
+          "destination_country_hu": "Olaszország",
+          "destination_country_code": "IT",
+          "route": "Central Mediterranean",
+          "scope": "sea_arrivals",
+          "data_date": "2026-10-31",
+          "people": 6114
+        },
+        {
+          "destination_country": "Greece",
+          "destination_country_hu": "Görögország",
+          "destination_country_code": "GR",
+          "route": "Eastern Mediterranean",
+          "scope": "sea_arrivals",
+          "data_date": "2026-10-31",
+          "people": 7569
+        }
+      ],
+      "is_aggregate_origin": false
+    },
+    {
+      "origin_country": "Sudan",
+      "origin_country_code": "SUD",
+      "people": 13442,
+      "destination_count": 4,
+      "destinations": [
+        {
+          "destination_country": "Italy",
+          "destination_country_hu": "Olaszország",
+          "destination_country_code": "IT",
+          "route": "Central Mediterranean",
+          "scope": "sea_arrivals",
+          "data_date": "2026-10-31",
+          "people": 2020
+        },
+        {
+          "destination_country": "Greece",
+          "destination_country_hu": "Görögország",
+          "destination_country_code": "GR",
+          "route": "Eastern Mediterranean",
+          "scope": "sea_arrivals",
+          "data_date": "2026-10-31",
+          "people": 10391
+        },
+        {
+          "destination_country": "Spain",
+          "destination_country_hu": "Spanyolország",
+          "destination_country_code": "ES",
+          "route": "Western Mediterranean / West African Atlantic",
+          "scope": "sea_and_land_arrivals",
+          "data_date": "2026-09-30",
+          "people": 749
+        },
+        {
+          "destination_country": "Cyprus",
+          "destination_country_hu": "Ciprus",
+          "destination_country_code": "CY",
+          "route": "Eastern Mediterranean",
+          "scope": "all_arrivals",
+          "data_date": "2026-10-31",
+          "people": 282
+        }
+      ],
+      "is_aggregate_origin": false
+    },
+    {
       "origin_country": "Algeria",
       "origin_country_code": "ALG",
       "people": 12490,
@@ -1160,78 +1232,6 @@
           "scope": "sea_and_land_arrivals",
           "data_date": "2026-09-30",
           "people": 9044
-        }
-      ],
-      "is_aggregate_origin": false
-    },
-    {
-      "origin_country": "Bangladesh",
-      "origin_country_code": "BGD",
-      "people": 12264,
-      "destination_count": 2,
-      "destinations": [
-        {
-          "destination_country": "Italy",
-          "destination_country_hu": "Olaszország",
-          "destination_country_code": "IT",
-          "route": "Central Mediterranean",
-          "scope": "sea_arrivals",
-          "data_date": "2026-10-31",
-          "people": 6114
-        },
-        {
-          "destination_country": "Greece",
-          "destination_country_hu": "Görögország",
-          "destination_country_code": "GR",
-          "route": "Eastern Mediterranean",
-          "scope": "sea_arrivals",
-          "data_date": "2026-09-30",
-          "people": 6150
-        }
-      ],
-      "is_aggregate_origin": false
-    },
-    {
-      "origin_country": "Sudan",
-      "origin_country_code": "SUD",
-      "people": 10589,
-      "destination_count": 4,
-      "destinations": [
-        {
-          "destination_country": "Italy",
-          "destination_country_hu": "Olaszország",
-          "destination_country_code": "IT",
-          "route": "Central Mediterranean",
-          "scope": "sea_arrivals",
-          "data_date": "2026-10-31",
-          "people": 2020
-        },
-        {
-          "destination_country": "Greece",
-          "destination_country_hu": "Görögország",
-          "destination_country_code": "GR",
-          "route": "Eastern Mediterranean",
-          "scope": "sea_arrivals",
-          "data_date": "2026-09-30",
-          "people": 7538
-        },
-        {
-          "destination_country": "Spain",
-          "destination_country_hu": "Spanyolország",
-          "destination_country_code": "ES",
-          "route": "Western Mediterranean / West African Atlantic",
-          "scope": "sea_and_land_arrivals",
-          "data_date": "2026-09-30",
-          "people": 749
-        },
-        {
-          "destination_country": "Cyprus",
-          "destination_country_hu": "Ciprus",
-          "destination_country_code": "CY",
-          "route": "Eastern Mediterranean",
-          "scope": "all_arrivals",
-          "data_date": "2026-10-31",
-          "people": 282
         }
       ],
       "is_aggregate_origin": false
@@ -1266,7 +1266,7 @@
     {
       "origin_country": "Somalia",
       "origin_country_code": "SOM",
-      "people": 4454,
+      "people": 4634,
       "destination_count": 4,
       "destinations": [
         {
@@ -1284,8 +1284,8 @@
           "destination_country_code": "GR",
           "route": "Eastern Mediterranean",
           "scope": "sea_arrivals",
-          "data_date": "2026-09-30",
-          "people": 568
+          "data_date": "2026-10-31",
+          "people": 748
         },
         {
           "destination_country": "Spain",
@@ -1311,7 +1311,7 @@
     {
       "origin_country": "Eritrea",
       "origin_country_code": "ERT",
-      "people": 3871,
+      "people": 4204,
       "destination_count": 2,
       "destinations": [
         {
@@ -1329,8 +1329,35 @@
           "destination_country_code": "GR",
           "route": "Eastern Mediterranean",
           "scope": "sea_arrivals",
-          "data_date": "2026-09-30",
-          "people": 1082
+          "data_date": "2026-10-31",
+          "people": 1415
+        }
+      ],
+      "is_aggregate_origin": false
+    },
+    {
+      "origin_country": "Egypt",
+      "origin_country_code": "ARE",
+      "people": 3519,
+      "destination_count": 2,
+      "destinations": [
+        {
+          "destination_country": "Italy",
+          "destination_country_hu": "Olaszország",
+          "destination_country_code": "IT",
+          "route": "Central Mediterranean",
+          "scope": "sea_arrivals",
+          "data_date": "2026-10-31",
+          "people": 1521
+        },
+        {
+          "destination_country": "Greece",
+          "destination_country_hu": "Görögország",
+          "destination_country_code": "GR",
+          "route": "Eastern Mediterranean",
+          "scope": "sea_arrivals",
+          "data_date": "2026-10-31",
+          "people": 1998
         }
       ],
       "is_aggregate_origin": false
@@ -1338,7 +1365,7 @@
     {
       "origin_country": "Others",
       "origin_country_code": "OTH",
-      "people": 3293,
+      "people": 3453,
       "destination_count": 4,
       "destinations": [
         {
@@ -1356,8 +1383,8 @@
           "destination_country_code": "GR",
           "route": "Eastern Mediterranean",
           "scope": "sea_arrivals",
-          "data_date": "2026-09-30",
-          "people": 987
+          "data_date": "2026-10-31",
+          "people": 1147
         },
         {
           "destination_country": "Spain",
@@ -1379,33 +1406,6 @@
         }
       ],
       "is_aggregate_origin": true
-    },
-    {
-      "origin_country": "Egypt",
-      "origin_country_code": "ARE",
-      "people": 3199,
-      "destination_count": 2,
-      "destinations": [
-        {
-          "destination_country": "Italy",
-          "destination_country_hu": "Olaszország",
-          "destination_country_code": "IT",
-          "route": "Central Mediterranean",
-          "scope": "sea_arrivals",
-          "data_date": "2026-10-31",
-          "people": 1521
-        },
-        {
-          "destination_country": "Greece",
-          "destination_country_hu": "Görögország",
-          "destination_country_code": "GR",
-          "route": "Eastern Mediterranean",
-          "scope": "sea_arrivals",
-          "data_date": "2026-09-30",
-          "people": 1678
-        }
-      ],
-      "is_aggregate_origin": false
     },
     {
       "origin_country": "Mali",
@@ -1437,7 +1437,7 @@
     {
       "origin_country": "Senegal",
       "origin_country_code": "SEN",
-      "people": 2199,
+      "people": 2201,
       "destination_count": 3,
       "destinations": [
         {
@@ -1455,8 +1455,8 @@
           "destination_country_code": "GR",
           "route": "Eastern Mediterranean",
           "scope": "sea_arrivals",
-          "data_date": "2026-09-30",
-          "people": 136
+          "data_date": "2026-10-31",
+          "people": 138
         },
         {
           "destination_country": "Spain",
@@ -1466,6 +1466,33 @@
           "scope": "sea_and_land_arrivals",
           "data_date": "2026-09-30",
           "people": 2009
+        }
+      ],
+      "is_aggregate_origin": false
+    },
+    {
+      "origin_country": "Afghanistan",
+      "origin_country_code": "AFG",
+      "people": 2173,
+      "destination_count": 2,
+      "destinations": [
+        {
+          "destination_country": "Italy",
+          "destination_country_hu": "Olaszország",
+          "destination_country_code": "IT",
+          "route": "Central Mediterranean",
+          "scope": "sea_arrivals",
+          "data_date": "2026-10-31",
+          "people": 68
+        },
+        {
+          "destination_country": "Greece",
+          "destination_country_hu": "Görögország",
+          "destination_country_code": "GR",
+          "route": "Eastern Mediterranean",
+          "scope": "sea_arrivals",
+          "data_date": "2026-10-31",
+          "people": 2105
         }
       ],
       "is_aggregate_origin": false
@@ -1493,33 +1520,6 @@
           "scope": "sea_and_land_arrivals",
           "data_date": "2026-09-30",
           "people": 1634
-        }
-      ],
-      "is_aggregate_origin": false
-    },
-    {
-      "origin_country": "Afghanistan",
-      "origin_country_code": "AFG",
-      "people": 1888,
-      "destination_count": 2,
-      "destinations": [
-        {
-          "destination_country": "Italy",
-          "destination_country_hu": "Olaszország",
-          "destination_country_code": "IT",
-          "route": "Central Mediterranean",
-          "scope": "sea_arrivals",
-          "data_date": "2026-10-31",
-          "people": 68
-        },
-        {
-          "destination_country": "Greece",
-          "destination_country_hu": "Görögország",
-          "destination_country_code": "GR",
-          "route": "Eastern Mediterranean",
-          "scope": "sea_arrivals",
-          "data_date": "2026-09-30",
-          "people": 1820
         }
       ],
       "is_aggregate_origin": false
@@ -1588,45 +1588,9 @@
       "is_aggregate_origin": false
     },
     {
-      "origin_country": "Syrian Arab Rep.",
-      "origin_country_code": "SYR",
-      "people": 1118,
-      "destination_count": 3,
-      "destinations": [
-        {
-          "destination_country": "Italy",
-          "destination_country_hu": "Olaszország",
-          "destination_country_code": "IT",
-          "route": "Central Mediterranean",
-          "scope": "sea_arrivals",
-          "data_date": "2026-10-31",
-          "people": 208
-        },
-        {
-          "destination_country": "Greece",
-          "destination_country_hu": "Görögország",
-          "destination_country_code": "GR",
-          "route": "Eastern Mediterranean",
-          "scope": "sea_arrivals",
-          "data_date": "2026-09-30",
-          "people": 693
-        },
-        {
-          "destination_country": "Cyprus",
-          "destination_country_hu": "Ciprus",
-          "destination_country_code": "CY",
-          "route": "Eastern Mediterranean",
-          "scope": "all_arrivals",
-          "data_date": "2026-10-31",
-          "people": 217
-        }
-      ],
-      "is_aggregate_origin": false
-    },
-    {
       "origin_country": "South Sudan",
       "origin_country_code": "SSD",
-      "people": 1117,
+      "people": 1376,
       "destination_count": 2,
       "destinations": [
         {
@@ -1644,8 +1608,44 @@
           "destination_country_code": "GR",
           "route": "Eastern Mediterranean",
           "scope": "sea_arrivals",
-          "data_date": "2026-09-30",
-          "people": 754
+          "data_date": "2026-10-31",
+          "people": 1013
+        }
+      ],
+      "is_aggregate_origin": false
+    },
+    {
+      "origin_country": "Syrian Arab Rep.",
+      "origin_country_code": "SYR",
+      "people": 1163,
+      "destination_count": 3,
+      "destinations": [
+        {
+          "destination_country": "Italy",
+          "destination_country_hu": "Olaszország",
+          "destination_country_code": "IT",
+          "route": "Central Mediterranean",
+          "scope": "sea_arrivals",
+          "data_date": "2026-10-31",
+          "people": 208
+        },
+        {
+          "destination_country": "Greece",
+          "destination_country_hu": "Görögország",
+          "destination_country_code": "GR",
+          "route": "Eastern Mediterranean",
+          "scope": "sea_arrivals",
+          "data_date": "2026-10-31",
+          "people": 738
+        },
+        {
+          "destination_country": "Cyprus",
+          "destination_country_hu": "Ciprus",
+          "destination_country_code": "CY",
+          "route": "Eastern Mediterranean",
+          "scope": "all_arrivals",
+          "data_date": "2026-10-31",
+          "people": 217
         }
       ],
       "is_aggregate_origin": false
@@ -1653,7 +1653,7 @@
     {
       "origin_country": "Ethiopia",
       "origin_country_code": "ETH",
-      "people": 943,
+      "people": 1062,
       "destination_count": 2,
       "destinations": [
         {
@@ -1671,8 +1671,8 @@
           "destination_country_code": "GR",
           "route": "Eastern Mediterranean",
           "scope": "sea_arrivals",
-          "data_date": "2026-09-30",
-          "people": 418
+          "data_date": "2026-10-31",
+          "people": 537
         }
       ],
       "is_aggregate_origin": false
@@ -1680,7 +1680,7 @@
     {
       "origin_country": "Yemen",
       "origin_country_code": "YEM",
-      "people": 821,
+      "people": 989,
       "destination_count": 2,
       "destinations": [
         {
@@ -1689,8 +1689,8 @@
           "destination_country_code": "GR",
           "route": "Eastern Mediterranean",
           "scope": "sea_arrivals",
-          "data_date": "2026-09-30",
-          "people": 742
+          "data_date": "2026-10-31",
+          "people": 910
         },
         {
           "destination_country": "Cyprus",
@@ -1759,6 +1759,33 @@
       "is_aggregate_origin": false
     },
     {
+      "origin_country": "State of Palestine",
+      "origin_country_code": "GAZ",
+      "people": 453,
+      "destination_count": 2,
+      "destinations": [
+        {
+          "destination_country": "Italy",
+          "destination_country_hu": "Olaszország",
+          "destination_country_code": "IT",
+          "route": "Central Mediterranean",
+          "scope": "sea_arrivals",
+          "data_date": "2026-10-31",
+          "people": 10
+        },
+        {
+          "destination_country": "Greece",
+          "destination_country_hu": "Görögország",
+          "destination_country_code": "GR",
+          "route": "Eastern Mediterranean",
+          "scope": "sea_arrivals",
+          "data_date": "2026-10-31",
+          "people": 443
+        }
+      ],
+      "is_aggregate_origin": false
+    },
+    {
       "origin_country": "Nigeria",
       "origin_country_code": "NIG",
       "people": 402,
@@ -1777,36 +1804,9 @@
       "is_aggregate_origin": false
     },
     {
-      "origin_country": "State of Palestine",
-      "origin_country_code": "GAZ",
-      "people": 384,
-      "destination_count": 2,
-      "destinations": [
-        {
-          "destination_country": "Italy",
-          "destination_country_hu": "Olaszország",
-          "destination_country_code": "IT",
-          "route": "Central Mediterranean",
-          "scope": "sea_arrivals",
-          "data_date": "2026-10-31",
-          "people": 10
-        },
-        {
-          "destination_country": "Greece",
-          "destination_country_hu": "Görögország",
-          "destination_country_code": "GR",
-          "route": "Eastern Mediterranean",
-          "scope": "sea_arrivals",
-          "data_date": "2026-09-30",
-          "people": 374
-        }
-      ],
-      "is_aggregate_origin": false
-    },
-    {
       "origin_country": "Cameroon",
       "origin_country_code": "CMR",
-      "people": 345,
+      "people": 362,
       "destination_count": 2,
       "destinations": [
         {
@@ -1824,8 +1824,8 @@
           "destination_country_code": "GR",
           "route": "Eastern Mediterranean",
           "scope": "sea_arrivals",
-          "data_date": "2026-09-30",
-          "people": 101
+          "data_date": "2026-10-31",
+          "people": 118
         }
       ],
       "is_aggregate_origin": false
@@ -1833,7 +1833,7 @@
     {
       "origin_country": "Sierra Leone",
       "origin_country_code": "SLE",
-      "people": 291,
+      "people": 294,
       "destination_count": 2,
       "destinations": [
         {
@@ -1851,8 +1851,8 @@
           "destination_country_code": "GR",
           "route": "Eastern Mediterranean",
           "scope": "sea_arrivals",
-          "data_date": "2026-09-30",
-          "people": 149
+          "data_date": "2026-10-31",
+          "people": 152
         }
       ],
       "is_aggregate_origin": false
@@ -1860,7 +1860,7 @@
     {
       "origin_country": "Stateless",
       "origin_country_code": "STA",
-      "people": 140,
+      "people": 172,
       "destination_count": 1,
       "destinations": [
         {
@@ -1869,8 +1869,8 @@
           "destination_country_code": "GR",
           "route": "Eastern Mediterranean",
           "scope": "sea_arrivals",
-          "data_date": "2026-09-30",
-          "people": 140
+          "data_date": "2026-10-31",
+          "people": 172
         }
       ],
       "is_aggregate_origin": false
@@ -1969,6 +1969,23 @@
   "movements": [
     {
       "year": 2026,
+      "data_date": "2026-10-31",
+      "origin_country": "Sudan",
+      "origin_country_code": "SUD",
+      "destination_country": "Greece",
+      "destination_country_hu": "Görögország",
+      "destination_country_code": "GR",
+      "route": "Eastern Mediterranean",
+      "scope": "sea_arrivals",
+      "scope_label": "Sea arrivals",
+      "people": 10391,
+      "source": "Government",
+      "source_dataset": "Europe Sea Arrivals",
+      "is_aggregate_origin": false,
+      "share_of_published_origin_data_percent": 35.11
+    },
+    {
+      "year": 2026,
       "data_date": "2026-09-30",
       "origin_country": "Algeria",
       "origin_country_code": "ALG",
@@ -1986,24 +2003,7 @@
     },
     {
       "year": 2026,
-      "data_date": "2026-09-30",
-      "origin_country": "Sudan",
-      "origin_country_code": "SUD",
-      "destination_country": "Greece",
-      "destination_country_hu": "Görögország",
-      "destination_country_code": "GR",
-      "route": "Eastern Mediterranean",
-      "scope": "sea_arrivals",
-      "scope_label": "Sea arrivals",
-      "people": 7538,
-      "source": "Government",
-      "source_dataset": "Europe Sea Arrivals",
-      "is_aggregate_origin": false,
-      "share_of_published_origin_data_percent": 32.31
-    },
-    {
-      "year": 2026,
-      "data_date": "2026-09-30",
+      "data_date": "2026-10-31",
       "origin_country": "Bangladesh",
       "origin_country_code": "BGD",
       "destination_country": "Greece",
@@ -2012,11 +2012,11 @@
       "route": "Eastern Mediterranean",
       "scope": "sea_arrivals",
       "scope_label": "Sea arrivals",
-      "people": 6150,
+      "people": 7569,
       "source": "Government",
       "source_dataset": "Europe Sea Arrivals",
       "is_aggregate_origin": false,
-      "share_of_published_origin_data_percent": 26.36
+      "share_of_published_origin_data_percent": 25.58
     },
     {
       "year": 2026,
@@ -2123,6 +2123,23 @@
     {
       "year": 2026,
       "data_date": "2026-10-31",
+      "origin_country": "Afghanistan",
+      "origin_country_code": "AFG",
+      "destination_country": "Greece",
+      "destination_country_hu": "Görögország",
+      "destination_country_code": "GR",
+      "route": "Eastern Mediterranean",
+      "scope": "sea_arrivals",
+      "scope_label": "Sea arrivals",
+      "people": 2105,
+      "source": "Government",
+      "source_dataset": "Europe Sea Arrivals",
+      "is_aggregate_origin": false,
+      "share_of_published_origin_data_percent": 7.11
+    },
+    {
+      "year": 2026,
+      "data_date": "2026-10-31",
       "origin_country": "Sudan",
       "origin_country_code": "SUD",
       "destination_country": "Italy",
@@ -2156,20 +2173,20 @@
     },
     {
       "year": 2026,
-      "data_date": "2026-09-30",
-      "origin_country": "Afghanistan",
-      "origin_country_code": "AFG",
+      "data_date": "2026-10-31",
+      "origin_country": "Egypt",
+      "origin_country_code": "ARE",
       "destination_country": "Greece",
       "destination_country_hu": "Görögország",
       "destination_country_code": "GR",
       "route": "Eastern Mediterranean",
       "scope": "sea_arrivals",
       "scope_label": "Sea arrivals",
-      "people": 1820,
+      "people": 1998,
       "source": "Government",
       "source_dataset": "Europe Sea Arrivals",
       "is_aggregate_origin": false,
-      "share_of_published_origin_data_percent": 7.8
+      "share_of_published_origin_data_percent": 6.75
     },
     {
       "year": 2026,
@@ -2187,23 +2204,6 @@
       "source_dataset": "Europe Sea Arrivals",
       "is_aggregate_origin": false,
       "share_of_published_origin_data_percent": 6.4
-    },
-    {
-      "year": 2026,
-      "data_date": "2026-09-30",
-      "origin_country": "Egypt",
-      "origin_country_code": "ARE",
-      "destination_country": "Greece",
-      "destination_country_hu": "Görögország",
-      "destination_country_code": "GR",
-      "route": "Eastern Mediterranean",
-      "scope": "sea_arrivals",
-      "scope_label": "Sea arrivals",
-      "people": 1678,
-      "source": "Government",
-      "source_dataset": "Europe Sea Arrivals",
-      "is_aggregate_origin": false,
-      "share_of_published_origin_data_percent": 7.19
     },
     {
       "year": 2026,
@@ -2258,6 +2258,23 @@
     },
     {
       "year": 2026,
+      "data_date": "2026-10-31",
+      "origin_country": "Eritrea",
+      "origin_country_code": "ERT",
+      "destination_country": "Greece",
+      "destination_country_hu": "Görögország",
+      "destination_country_code": "GR",
+      "route": "Eastern Mediterranean",
+      "scope": "sea_arrivals",
+      "scope_label": "Sea arrivals",
+      "people": 1415,
+      "source": "Government",
+      "source_dataset": "Europe Sea Arrivals",
+      "is_aggregate_origin": false,
+      "share_of_published_origin_data_percent": 4.78
+    },
+    {
+      "year": 2026,
       "data_date": "2026-09-30",
       "origin_country": "Others",
       "origin_country_code": "OTH",
@@ -2292,24 +2309,7 @@
     },
     {
       "year": 2026,
-      "data_date": "2026-09-30",
-      "origin_country": "Eritrea",
-      "origin_country_code": "ERT",
-      "destination_country": "Greece",
-      "destination_country_hu": "Görögország",
-      "destination_country_code": "GR",
-      "route": "Eastern Mediterranean",
-      "scope": "sea_arrivals",
-      "scope_label": "Sea arrivals",
-      "people": 1082,
-      "source": "Government",
-      "source_dataset": "Europe Sea Arrivals",
-      "is_aggregate_origin": false,
-      "share_of_published_origin_data_percent": 4.64
-    },
-    {
-      "year": 2026,
-      "data_date": "2026-09-30",
+      "data_date": "2026-10-31",
       "origin_country": "Others",
       "origin_country_code": "OTH",
       "destination_country": "Greece",
@@ -2318,15 +2318,15 @@
       "route": "Eastern Mediterranean",
       "scope": "sea_arrivals",
       "scope_label": "Sea arrivals",
-      "people": 987,
+      "people": 1147,
       "source": "Government",
       "source_dataset": "Europe Sea Arrivals",
       "is_aggregate_origin": true,
-      "share_of_published_origin_data_percent": 4.23
+      "share_of_published_origin_data_percent": 3.88
     },
     {
       "year": 2026,
-      "data_date": "2026-09-30",
+      "data_date": "2026-10-31",
       "origin_country": "South Sudan",
       "origin_country_code": "SSD",
       "destination_country": "Greece",
@@ -2335,11 +2335,28 @@
       "route": "Eastern Mediterranean",
       "scope": "sea_arrivals",
       "scope_label": "Sea arrivals",
-      "people": 754,
+      "people": 1013,
       "source": "Government",
       "source_dataset": "Europe Sea Arrivals",
       "is_aggregate_origin": false,
-      "share_of_published_origin_data_percent": 3.23
+      "share_of_published_origin_data_percent": 3.42
+    },
+    {
+      "year": 2026,
+      "data_date": "2026-10-31",
+      "origin_country": "Yemen",
+      "origin_country_code": "YEM",
+      "destination_country": "Greece",
+      "destination_country_hu": "Görögország",
+      "destination_country_code": "GR",
+      "route": "Eastern Mediterranean",
+      "scope": "sea_arrivals",
+      "scope_label": "Sea arrivals",
+      "people": 910,
+      "source": "Government",
+      "source_dataset": "Europe Sea Arrivals",
+      "is_aggregate_origin": false,
+      "share_of_published_origin_data_percent": 3.07
     },
     {
       "year": 2026,
@@ -2360,41 +2377,7 @@
     },
     {
       "year": 2026,
-      "data_date": "2026-09-30",
-      "origin_country": "Yemen",
-      "origin_country_code": "YEM",
-      "destination_country": "Greece",
-      "destination_country_hu": "Görögország",
-      "destination_country_code": "GR",
-      "route": "Eastern Mediterranean",
-      "scope": "sea_arrivals",
-      "scope_label": "Sea arrivals",
-      "people": 742,
-      "source": "Government",
-      "source_dataset": "Europe Sea Arrivals",
-      "is_aggregate_origin": false,
-      "share_of_published_origin_data_percent": 3.18
-    },
-    {
-      "year": 2026,
-      "data_date": "2026-09-30",
-      "origin_country": "Syrian Arab Rep.",
-      "origin_country_code": "SYR",
-      "destination_country": "Greece",
-      "destination_country_hu": "Görögország",
-      "destination_country_code": "GR",
-      "route": "Eastern Mediterranean",
-      "scope": "sea_arrivals",
-      "scope_label": "Sea arrivals",
-      "people": 693,
-      "source": "Government",
-      "source_dataset": "Europe Sea Arrivals",
-      "is_aggregate_origin": false,
-      "share_of_published_origin_data_percent": 2.97
-    },
-    {
-      "year": 2026,
-      "data_date": "2026-09-30",
+      "data_date": "2026-10-31",
       "origin_country": "Somalia",
       "origin_country_code": "SOM",
       "destination_country": "Greece",
@@ -2403,11 +2386,45 @@
       "route": "Eastern Mediterranean",
       "scope": "sea_arrivals",
       "scope_label": "Sea arrivals",
-      "people": 568,
+      "people": 748,
       "source": "Government",
       "source_dataset": "Europe Sea Arrivals",
       "is_aggregate_origin": false,
-      "share_of_published_origin_data_percent": 2.43
+      "share_of_published_origin_data_percent": 2.53
+    },
+    {
+      "year": 2026,
+      "data_date": "2026-10-31",
+      "origin_country": "Syrian Arab Rep.",
+      "origin_country_code": "SYR",
+      "destination_country": "Greece",
+      "destination_country_hu": "Görögország",
+      "destination_country_code": "GR",
+      "route": "Eastern Mediterranean",
+      "scope": "sea_arrivals",
+      "scope_label": "Sea arrivals",
+      "people": 738,
+      "source": "Government",
+      "source_dataset": "Europe Sea Arrivals",
+      "is_aggregate_origin": false,
+      "share_of_published_origin_data_percent": 2.49
+    },
+    {
+      "year": 2026,
+      "data_date": "2026-10-31",
+      "origin_country": "Ethiopia",
+      "origin_country_code": "ETH",
+      "destination_country": "Greece",
+      "destination_country_hu": "Görögország",
+      "destination_country_code": "GR",
+      "route": "Eastern Mediterranean",
+      "scope": "sea_arrivals",
+      "scope_label": "Sea arrivals",
+      "people": 537,
+      "source": "Government",
+      "source_dataset": "Europe Sea Arrivals",
+      "is_aggregate_origin": false,
+      "share_of_published_origin_data_percent": 1.81
     },
     {
       "year": 2026,
@@ -2479,20 +2496,20 @@
     },
     {
       "year": 2026,
-      "data_date": "2026-09-30",
-      "origin_country": "Ethiopia",
-      "origin_country_code": "ETH",
+      "data_date": "2026-10-31",
+      "origin_country": "State of Palestine",
+      "origin_country_code": "GAZ",
       "destination_country": "Greece",
       "destination_country_hu": "Görögország",
       "destination_country_code": "GR",
       "route": "Eastern Mediterranean",
       "scope": "sea_arrivals",
       "scope_label": "Sea arrivals",
-      "people": 418,
+      "people": 443,
       "source": "Government",
       "source_dataset": "Europe Sea Arrivals",
       "is_aggregate_origin": false,
-      "share_of_published_origin_data_percent": 1.79
+      "share_of_published_origin_data_percent": 1.5
     },
     {
       "year": 2026,
@@ -2578,23 +2595,6 @@
       "source_dataset": "Europe Sea Arrivals",
       "is_aggregate_origin": false,
       "share_of_published_origin_data_percent": 1.45
-    },
-    {
-      "year": 2026,
-      "data_date": "2026-09-30",
-      "origin_country": "State of Palestine",
-      "origin_country_code": "GAZ",
-      "destination_country": "Greece",
-      "destination_country_hu": "Görögország",
-      "destination_country_code": "GR",
-      "route": "Eastern Mediterranean",
-      "scope": "sea_arrivals",
-      "scope_label": "Sea arrivals",
-      "people": 374,
-      "source": "Government",
-      "source_dataset": "Europe Sea Arrivals",
-      "is_aggregate_origin": false,
-      "share_of_published_origin_data_percent": 1.6
     },
     {
       "year": 2026,
@@ -2734,7 +2734,24 @@
     },
     {
       "year": 2026,
-      "data_date": "2026-09-30",
+      "data_date": "2026-10-31",
+      "origin_country": "Stateless",
+      "origin_country_code": "STA",
+      "destination_country": "Greece",
+      "destination_country_hu": "Görögország",
+      "destination_country_code": "GR",
+      "route": "Eastern Mediterranean",
+      "scope": "sea_arrivals",
+      "scope_label": "Sea arrivals",
+      "people": 172,
+      "source": "Government",
+      "source_dataset": "Europe Sea Arrivals",
+      "is_aggregate_origin": false,
+      "share_of_published_origin_data_percent": 0.58
+    },
+    {
+      "year": 2026,
+      "data_date": "2026-10-31",
       "origin_country": "Sierra Leone",
       "origin_country_code": "SLE",
       "destination_country": "Greece",
@@ -2743,11 +2760,11 @@
       "route": "Eastern Mediterranean",
       "scope": "sea_arrivals",
       "scope_label": "Sea arrivals",
-      "people": 149,
+      "people": 152,
       "source": "Government",
       "source_dataset": "Europe Sea Arrivals",
       "is_aggregate_origin": false,
-      "share_of_published_origin_data_percent": 0.64
+      "share_of_published_origin_data_percent": 0.51
     },
     {
       "year": 2026,
@@ -2768,24 +2785,7 @@
     },
     {
       "year": 2026,
-      "data_date": "2026-09-30",
-      "origin_country": "Stateless",
-      "origin_country_code": "STA",
-      "destination_country": "Greece",
-      "destination_country_hu": "Görögország",
-      "destination_country_code": "GR",
-      "route": "Eastern Mediterranean",
-      "scope": "sea_arrivals",
-      "scope_label": "Sea arrivals",
-      "people": 140,
-      "source": "Government",
-      "source_dataset": "Europe Sea Arrivals",
-      "is_aggregate_origin": false,
-      "share_of_published_origin_data_percent": 0.6
-    },
-    {
-      "year": 2026,
-      "data_date": "2026-09-30",
+      "data_date": "2026-10-31",
       "origin_country": "Senegal",
       "origin_country_code": "SEN",
       "destination_country": "Greece",
@@ -2794,11 +2794,11 @@
       "route": "Eastern Mediterranean",
       "scope": "sea_arrivals",
       "scope_label": "Sea arrivals",
-      "people": 136,
+      "people": 138,
       "source": "Government",
       "source_dataset": "Europe Sea Arrivals",
       "is_aggregate_origin": false,
-      "share_of_published_origin_data_percent": 0.58
+      "share_of_published_origin_data_percent": 0.47
     },
     {
       "year": 2026,
@@ -2836,7 +2836,7 @@
     },
     {
       "year": 2026,
-      "data_date": "2026-09-30",
+      "data_date": "2026-10-31",
       "origin_country": "Cameroon",
       "origin_country_code": "CMR",
       "destination_country": "Greece",
@@ -2845,11 +2845,11 @@
       "route": "Eastern Mediterranean",
       "scope": "sea_arrivals",
       "scope_label": "Sea arrivals",
-      "people": 101,
+      "people": 118,
       "source": "Government",
       "source_dataset": "Europe Sea Arrivals",
       "is_aggregate_origin": false,
-      "share_of_published_origin_data_percent": 0.43
+      "share_of_published_origin_data_percent": 0.4
     },
     {
       "year": 2026,
