@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T11:41:01.806Z",
+  "generated_at": "2026-12-18T11:19:00.897Z",
   "status": "ok",
   "source": "EUAA",
   "source_type": "official",
@@ -47,13 +47,13 @@
   ],
   "metrics": {
     "applications_last_12_months": null,
-    "recognition_rate_pct": 27,
+    "recognition_rate_pct": null,
     "pending_cases": null,
     "trend_indicators": {
-      "afghan_applications_pct": 70,
+      "afghan_applications_pct": null,
       "syrian_applications_pct": null,
-      "turkish_applications_pct": 75,
-      "ukrainian_applications_pct": 75
+      "turkish_applications_pct": null,
+      "ukrainian_applications_pct": null
     }
   }
 }
