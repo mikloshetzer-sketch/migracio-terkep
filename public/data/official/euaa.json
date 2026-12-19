@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T11:19:00.897Z",
+  "generated_at": "2026-12-19T10:46:50.602Z",
   "status": "ok",
   "source": "EUAA",
   "source_type": "official",
@@ -34,9 +34,9 @@
     },
     {
       "url": "https://www.euaa.europa.eu/latest-asylum-trends-monthly-overview/pending-cases",
-      "ok": true,
-      "status": 200,
-      "error": null
+      "ok": false,
+      "status": 404,
+      "error": "HTTP 404"
     },
     {
       "url": "https://www.euaa.europa.eu/latest-asylum-trends-monthly-overview/annexes",
@@ -47,13 +47,13 @@
   ],
   "metrics": {
     "applications_last_12_months": null,
-    "recognition_rate_pct": null,
-    "pending_cases": null,
+    "recognition_rate_pct": 27,
+    "pending_cases": 20,
     "trend_indicators": {
-      "afghan_applications_pct": null,
+      "afghan_applications_pct": 70,
       "syrian_applications_pct": null,
-      "turkish_applications_pct": null,
-      "ukrainian_applications_pct": null
+      "turkish_applications_pct": 75,
+      "ukrainian_applications_pct": 75
     }
   }
 }
