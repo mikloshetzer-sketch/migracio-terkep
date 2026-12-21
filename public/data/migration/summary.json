@@ -1,7 +1,7 @@
 {
   "metadata": {
     "dataset": "EU Migration Monitor - Dashboard Summary",
-    "generated_at": "2026-12-20T10:15:39.291Z",
+    "generated_at": "2026-12-21T12:01:38.622Z",
     "source": "UNHCR",
     "source_dataset": "Europe Sea Arrivals",
     "source_url": "https://data.unhcr.org/en/situations/europe-sea-arrivals",
@@ -9,46 +9,46 @@
   },
   "headline": {
     "year": 2026,
-    "arrivals_ytd": 126605,
-    "sea_arrivals_ytd": 112818,
-    "land_arrivals_ytd": 13787,
-    "sea_share_percent": 89.11,
-    "land_share_percent": 10.89
+    "arrivals_ytd": 127594,
+    "sea_arrivals_ytd": 113795,
+    "land_arrivals_ytd": 13799,
+    "sea_share_percent": 89.19,
+    "land_share_percent": 10.81
   },
   "periods": {
     "last_7_days": {
       "label": "Last 7 days",
       "available": true,
-      "arrivals": 493,
+      "arrivals": 1299,
       "actual_days": 7,
-      "reference_date": "2026-12-13",
-      "current_date": "2026-12-20",
+      "reference_date": "2026-12-14",
+      "current_date": "2026-12-21",
       "status": "ok"
     },
     "last_30_days": {
       "label": "Last 30 days",
       "available": true,
-      "arrivals": 12716,
+      "arrivals": 13705,
       "actual_days": 30,
-      "reference_date": "2026-11-20",
-      "current_date": "2026-12-20",
+      "reference_date": "2026-11-21",
+      "current_date": "2026-12-21",
       "status": "ok"
     },
     "latest_reported_change": {
       "label": "Latest reported change",
       "available": true,
-      "arrivals": 0,
+      "arrivals": 989,
       "actual_days": 1,
-      "reference_date": "2026-12-19",
-      "current_date": "2026-12-20",
+      "reference_date": "2026-12-20",
+      "current_date": "2026-12-21",
       "status": "ok"
     }
   },
   "latest_month": {
     "date": "2026-12-01",
-    "arrivals": 1223,
-    "sea_arrivals": 1052,
-    "land_arrivals": 171,
+    "arrivals": 2212,
+    "sea_arrivals": 2029,
+    "land_arrivals": 183,
     "month_status": "partial",
     "month_complete": false,
     "change": null,
@@ -72,7 +72,7 @@
     "change_percent": 40.26
   },
   "data_status": {
-    "snapshot_count": 148,
+    "snapshot_count": 149,
     "seven_day_available": true,
     "thirty_day_available": true,
     "latest_available_month": "2026-12-01",

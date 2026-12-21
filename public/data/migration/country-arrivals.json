@@ -1,7 +1,7 @@
 {
   "metadata": {
     "dataset": "EU Migration Monitor - Country Arrivals",
-    "generated_at": "2026-12-20T10:15:35.778Z",
+    "generated_at": "2026-12-21T12:01:35.297Z",
     "year": 2026,
     "source": "UNHCR",
     "source_dataset": "Europe Sea Arrivals",
@@ -19,8 +19,8 @@
     "important_note": "Country datasets may have different reporting cut-off dates. Malta remains excluded until a stable country-level source is added."
   },
   "summary": {
-    "regional_arrivals_ytd": 126605,
-    "country_breakdown_total": 126490,
+    "regional_arrivals_ytd": 127594,
+    "country_breakdown_total": 127479,
     "country_breakdown_coverage_percent": 99.91,
     "covered_countries": 4,
     "configured_countries": 4,
@@ -30,7 +30,7 @@
     "top_arrival_country_hu": "Spanyolország",
     "top_arrival_country_code": "ES",
     "top_arrival_country_arrivals": 49410,
-    "top_arrival_country_share_percent": 39.03
+    "top_arrival_country_share_percent": 38.72
   },
   "countries": [
     {
@@ -41,7 +41,7 @@
       "arrivals_ytd": 49410,
       "sea_arrivals_ytd": null,
       "land_arrivals_ytd": null,
-      "share_of_regional_total_percent": 39.03,
+      "share_of_regional_total_percent": 38.72,
       "latest_month": {
         "date": "2026-11-01",
         "year": 2026,
@@ -137,7 +137,7 @@
       "arrivals_ytd": 45533,
       "sea_arrivals_ytd": 37978,
       "land_arrivals_ytd": 7555,
-      "share_of_regional_total_percent": 35.96,
+      "share_of_regional_total_percent": 35.69,
       "latest_month": null,
       "latest_data_date": "2026-12-13",
       "monthly": [],
@@ -164,15 +164,15 @@
       "country_hu": "Olaszország",
       "country_code": "IT",
       "route": "Central Mediterranean",
-      "arrivals_ytd": 29839,
-      "sea_arrivals_ytd": 29839,
+      "arrivals_ytd": 30810,
+      "sea_arrivals_ytd": 30810,
       "land_arrivals_ytd": null,
-      "share_of_regional_total_percent": 23.57,
+      "share_of_regional_total_percent": 24.15,
       "latest_month": {
         "date": "2026-12-01",
         "year": 2026,
         "month": 12,
-        "people": 712
+        "people": 1683
       },
       "latest_data_date": null,
       "monthly": [
@@ -246,7 +246,7 @@
           "date": "2026-12-01",
           "year": 2026,
           "month": 12,
-          "people": 712
+          "people": 1683
         }
       ],
       "status": "ok",
@@ -266,12 +266,12 @@
       "country_hu": "Ciprus",
       "country_code": "CY",
       "route": "Eastern Mediterranean",
-      "arrivals_ytd": 1708,
-      "sea_arrivals_ytd": 274,
-      "land_arrivals_ytd": 1434,
+      "arrivals_ytd": 1726,
+      "sea_arrivals_ytd": 280,
+      "land_arrivals_ytd": 1446,
       "share_of_regional_total_percent": 1.35,
       "latest_month": null,
-      "latest_data_date": "2026-12-13",
+      "latest_data_date": "2026-12-20",
       "monthly": [],
       "status": "ok",
       "data_granularity": "annual_cumulative",
@@ -280,14 +280,14 @@
         {
           "type": "sea",
           "url": "https://data.unhcr.org/population/?geo_id=616&population_group=4797&sv_id=100&widget_id=663861&year=latest",
-          "date": "2026-12-13",
-          "people": 274
+          "date": "2026-12-20",
+          "people": 280
         },
         {
           "type": "land",
           "url": "https://data.unhcr.org/population/?geo_id=616&population_group=4798&sv_id=100&widget_id=663862&year=latest",
-          "date": "2026-12-13",
-          "people": 1434
+          "date": "2026-12-20",
+          "people": 1446
         }
       ]
     }
