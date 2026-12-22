@@ -1,7 +1,7 @@
 {
   "metadata": {
     "dataset": "EU Migration Monitor - Country Arrivals",
-    "generated_at": "2026-12-21T12:01:35.297Z",
+    "generated_at": "2026-12-22T11:49:53.497Z",
     "year": 2026,
     "source": "UNHCR",
     "source_dataset": "Europe Sea Arrivals",
@@ -19,8 +19,8 @@
     "important_note": "Country datasets may have different reporting cut-off dates. Malta remains excluded until a stable country-level source is added."
   },
   "summary": {
-    "regional_arrivals_ytd": 127594,
-    "country_breakdown_total": 127479,
+    "regional_arrivals_ytd": 131299,
+    "country_breakdown_total": 131184,
     "country_breakdown_coverage_percent": 99.91,
     "covered_countries": 4,
     "configured_countries": 4,
@@ -29,8 +29,8 @@
     "top_arrival_country": "Spain",
     "top_arrival_country_hu": "Spanyolország",
     "top_arrival_country_code": "ES",
-    "top_arrival_country_arrivals": 49410,
-    "top_arrival_country_share_percent": 38.72
+    "top_arrival_country_arrivals": 53115,
+    "top_arrival_country_share_percent": 40.45
   },
   "countries": [
     {
@@ -38,15 +38,15 @@
       "country_hu": "Spanyolország",
       "country_code": "ES",
       "route": "Western Mediterranean / West African Atlantic",
-      "arrivals_ytd": 49410,
+      "arrivals_ytd": 53115,
       "sea_arrivals_ytd": null,
       "land_arrivals_ytd": null,
-      "share_of_regional_total_percent": 38.72,
+      "share_of_regional_total_percent": 40.45,
       "latest_month": {
-        "date": "2026-11-01",
+        "date": "2026-12-01",
         "year": 2026,
-        "month": 11,
-        "people": 16468
+        "month": 12,
+        "people": 3705
       },
       "latest_data_date": null,
       "monthly": [
@@ -115,6 +115,12 @@
           "year": 2026,
           "month": 11,
           "people": 16468
+        },
+        {
+          "date": "2026-12-01",
+          "year": 2026,
+          "month": 12,
+          "people": 3705
         }
       ],
       "status": "ok",
@@ -137,7 +143,7 @@
       "arrivals_ytd": 45533,
       "sea_arrivals_ytd": 37978,
       "land_arrivals_ytd": 7555,
-      "share_of_regional_total_percent": 35.69,
+      "share_of_regional_total_percent": 34.68,
       "latest_month": null,
       "latest_data_date": "2026-12-13",
       "monthly": [],
@@ -167,7 +173,7 @@
       "arrivals_ytd": 30810,
       "sea_arrivals_ytd": 30810,
       "land_arrivals_ytd": null,
-      "share_of_regional_total_percent": 24.15,
+      "share_of_regional_total_percent": 23.47,
       "latest_month": {
         "date": "2026-12-01",
         "year": 2026,
@@ -269,7 +275,7 @@
       "arrivals_ytd": 1726,
       "sea_arrivals_ytd": 280,
       "land_arrivals_ytd": 1446,
-      "share_of_regional_total_percent": 1.35,
+      "share_of_regional_total_percent": 1.31,
       "latest_month": null,
       "latest_data_date": "2026-12-20",
       "monthly": [],
