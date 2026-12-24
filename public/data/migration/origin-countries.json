@@ -1,7 +1,7 @@
 {
   "metadata": {
     "dataset": "EU Migration Monitor - Countries of Origin",
-    "generated_at": "2026-12-23T11:39:45.806Z",
+    "generated_at": "2026-12-24T11:44:10.601Z",
     "year": 2026,
     "source": "UNHCR",
     "source_dataset": "Europe Sea Arrivals",
@@ -18,7 +18,7 @@
   "summary": {
     "configured_destinations": 4,
     "successful_destinations": 4,
-    "movement_records": 60,
+    "movement_records": 61,
     "distinct_origin_categories": 31,
     "distinct_named_origins": 30,
     "top_origin_country": "Bangladesh",
@@ -1026,11 +1026,28 @@
       "scope": "all_arrivals",
       "scope_label": "Sea and land arrivals",
       "data_date": "2026-11-30",
-      "published_origin_total": 1237,
-      "origin_categories": 5,
+      "published_origin_total": 1693,
+      "origin_categories": 6,
       "status": "ok",
       "source_url": "https://data.unhcr.org/population/get/origin?fromDate=2026-01-01&geo_id=616&limit=6&population_collection=28&sv_id=100&widget_id=663858",
       "origins": [
+        {
+          "year": 2026,
+          "data_date": "2026-11-30",
+          "origin_country": "Others",
+          "origin_country_code": "OTH",
+          "destination_country": "Cyprus",
+          "destination_country_hu": "Ciprus",
+          "destination_country_code": "CY",
+          "route": "Eastern Mediterranean",
+          "scope": "all_arrivals",
+          "scope_label": "Sea and land arrivals",
+          "people": 456,
+          "source": "Government, UNHCR",
+          "source_dataset": "Europe Sea Arrivals",
+          "is_aggregate_origin": true,
+          "share_of_published_origin_data_percent": 26.93
+        },
         {
           "year": 2026,
           "data_date": "2026-11-30",
@@ -1046,7 +1063,7 @@
           "source": "Government, UNHCR",
           "source_dataset": "Europe Sea Arrivals",
           "is_aggregate_origin": false,
-          "share_of_published_origin_data_percent": 32.82
+          "share_of_published_origin_data_percent": 23.98
         },
         {
           "year": 2026,
@@ -1063,7 +1080,7 @@
           "source": "Government, UNHCR",
           "source_dataset": "Europe Sea Arrivals",
           "is_aggregate_origin": false,
-          "share_of_published_origin_data_percent": 27.49
+          "share_of_published_origin_data_percent": 20.08
         },
         {
           "year": 2026,
@@ -1080,7 +1097,7 @@
           "source": "Government, UNHCR",
           "source_dataset": "Europe Sea Arrivals",
           "is_aggregate_origin": false,
-          "share_of_published_origin_data_percent": 20.86
+          "share_of_published_origin_data_percent": 15.24
         },
         {
           "year": 2026,
@@ -1097,7 +1114,7 @@
           "source": "Government, UNHCR",
           "source_dataset": "Europe Sea Arrivals",
           "is_aggregate_origin": false,
-          "share_of_published_origin_data_percent": 11.56
+          "share_of_published_origin_data_percent": 8.45
         },
         {
           "year": 2026,
@@ -1114,7 +1131,7 @@
           "source": "Government, UNHCR",
           "source_dataset": "Europe Sea Arrivals",
           "is_aggregate_origin": false,
-          "share_of_published_origin_data_percent": 7.28
+          "share_of_published_origin_data_percent": 5.32
         }
       ]
     }
@@ -1348,8 +1365,8 @@
     {
       "origin_country": "Others",
       "origin_country_code": "OTH",
-      "people": 3082,
-      "destination_count": 3,
+      "people": 3538,
+      "destination_count": 4,
       "destinations": [
         {
           "destination_country": "Italy",
@@ -1377,6 +1394,15 @@
           "scope": "sea_and_land_arrivals",
           "data_date": "2026-09-30",
           "people": 1397
+        },
+        {
+          "destination_country": "Cyprus",
+          "destination_country_hu": "Ciprus",
+          "destination_country_code": "CY",
+          "route": "Eastern Mediterranean",
+          "scope": "all_arrivals",
+          "data_date": "2026-11-30",
+          "people": 456
         }
       ],
       "is_aggregate_origin": true
@@ -2470,6 +2496,23 @@
     },
     {
       "year": 2026,
+      "data_date": "2026-11-30",
+      "origin_country": "Others",
+      "origin_country_code": "OTH",
+      "destination_country": "Cyprus",
+      "destination_country_hu": "Ciprus",
+      "destination_country_code": "CY",
+      "route": "Eastern Mediterranean",
+      "scope": "all_arrivals",
+      "scope_label": "Sea and land arrivals",
+      "people": 456,
+      "source": "Government, UNHCR",
+      "source_dataset": "Europe Sea Arrivals",
+      "is_aggregate_origin": true,
+      "share_of_published_origin_data_percent": 26.93
+    },
+    {
+      "year": 2026,
       "data_date": "2026-10-31",
       "origin_country": "State of Palestine",
       "origin_country_code": "GAZ",
@@ -2534,7 +2577,7 @@
       "source": "Government, UNHCR",
       "source_dataset": "Europe Sea Arrivals",
       "is_aggregate_origin": false,
-      "share_of_published_origin_data_percent": 32.82
+      "share_of_published_origin_data_percent": 23.98
     },
     {
       "year": 2026,
@@ -2619,7 +2662,7 @@
       "source": "Government, UNHCR",
       "source_dataset": "Europe Sea Arrivals",
       "is_aggregate_origin": false,
-      "share_of_published_origin_data_percent": 27.49
+      "share_of_published_origin_data_percent": 20.08
     },
     {
       "year": 2026,
@@ -2653,7 +2696,7 @@
       "source": "Government, UNHCR",
       "source_dataset": "Europe Sea Arrivals",
       "is_aggregate_origin": false,
-      "share_of_published_origin_data_percent": 20.86
+      "share_of_published_origin_data_percent": 15.24
     },
     {
       "year": 2026,
@@ -2755,7 +2798,7 @@
       "source": "Government, UNHCR",
       "source_dataset": "Europe Sea Arrivals",
       "is_aggregate_origin": false,
-      "share_of_published_origin_data_percent": 11.56
+      "share_of_published_origin_data_percent": 8.45
     },
     {
       "year": 2026,
@@ -2874,7 +2917,7 @@
       "source": "Government, UNHCR",
       "source_dataset": "Europe Sea Arrivals",
       "is_aggregate_origin": false,
-      "share_of_published_origin_data_percent": 7.28
+      "share_of_published_origin_data_percent": 5.32
     },
     {
       "year": 2026,
