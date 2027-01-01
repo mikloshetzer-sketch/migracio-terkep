@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-31T23:00:27.292Z",
+  "updated_at": "2027-01-01T04:53:09.077Z",
   "source": "GDELT Project API",
-  "status": "script_error",
-  "message": "fetch failed",
+  "status": "ok",
+  "message": "ok",
   "count": 0,
   "reports": []
 }
